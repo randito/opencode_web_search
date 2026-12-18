@@ -1,0 +1,3 @@
+#!/bin/sh
+# Use a private server so this project reads the current Ito configuration.
+exec opencode --standalone "$@"
